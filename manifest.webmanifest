@@ -1,0 +1,25 @@
+{
+  "name": "Treat Beauty House AS",
+  "short_name": "Treat Beauty",
+  "description": "Treat Beauty House tilbyr skjønnhetspleie i Lørenskog. Se hva vi gjør, og send oss en e-post hvis du vil vite mer.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#5a2340",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
